@@ -1,0 +1,28 @@
+name: Denni hreflang
+
+on:
+  schedule:
+    - cron: "15 5 * * *"   # denne 05:15 UTC, po nocni synchronizaci Brani
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Sestavit mapu a sitemapy
+        run: python pipeline/build.py --limit 3000
+      - name: Commit a push
+        run: |
+          git config user.name "hreflang-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "hreflang $(date -u +%F)" || echo "nic ke commitu"
+          git push
