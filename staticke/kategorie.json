@@ -1,0 +1,2560 @@
+[
+{
+"cz": "/topy/",
+"pl": "/topy/",
+"sk": "/topy/"
+},
+{
+"cz": "/saty-sukne/",
+"pl": "/sukienki-spodnice/",
+"sk": "/saty-sukne/"
+},
+{
+"cz": "/kalhoty/",
+"pl": "/spodnie/",
+"sk": "/nohavice/"
+},
+{
+"cz": "/svetry-mikiny/",
+"pl": "/swetry-bluzy/",
+"sk": "/svetre-mikiny/"
+},
+{
+"cz": "/vesty/",
+"pl": "/kamizelki/",
+"sk": "/vesty/"
+},
+{
+"cz": "/kabaty-bundy/",
+"pl": "/plaszcze-kurtki/",
+"sk": "/kabaty-bundy/"
+},
+{
+"cz": "/obuv/",
+"pl": "/obuwie/",
+"sk": "/obuv/"
+},
+{
+"cz": "/doplnky/",
+"pl": "/akcesoria/",
+"sk": "/doplnky/"
+},
+{
+"cz": "/kabaty/",
+"pl": "/plaszcze/",
+"sk": "/kabaty/"
+},
+{
+"cz": "/cardigany/",
+"pl": "/kardigany/",
+"sk": "/cardigany/"
+},
+{
+"cz": "/svetrove-saty/",
+"pl": "/sukienki-swetrowe/",
+"sk": "/svetrove-saty/"
+},
+{
+"cz": "/svetry/",
+"pl": "/swetry/",
+"sk": "/svetre/"
+},
+{
+"cz": "/mikiny/",
+"pl": "/bluzy/",
+"sk": "/mikiny/"
+},
+{
+"cz": "/svetrove-soupravy-komplety/",
+"pl": "/zestawy-komplety-swetrowe/",
+"sk": "/svetrove-supravy-komplety/"
+},
+{
+"cz": "/tricka--kratky-rukav/",
+"pl": "/t-shirty-z-krotkim-rekawem/",
+"sk": "/tricka--kratky-rukav/"
+},
+{
+"cz": "/tricka--dlouhy-rukav/",
+"pl": "/t-shirty-z-dlugim-rekawem/",
+"sk": "/tricka--dlhy-rukav/"
+},
+{
+"cz": "/elegantni-topy/",
+"pl": "/eleganckie-topy/",
+"sk": "/elegantne-topy/"
+},
+{
+"cz": "/crop-topy/",
+"pl": "/crop-topy/",
+"sk": "/crop-topy/"
+},
+{
+"cz": "/kosile-halenky/",
+"pl": "/koszule-bluzki/",
+"sk": "/kosele-bluzky/"
+},
+{
+"cz": "/elegantni-saty/",
+"pl": "/eleganckie-sukienki/",
+"sk": "/elegantne-saty/"
+},
+{
+"cz": "/denim-saty/",
+"pl": "/sukienki-jeansowe/",
+"sk": "/denim-saty/"
+},
+{
+"cz": "/kosilove-saty/",
+"pl": "/sukienki-koszulowe/",
+"sk": "/koselove-saty/"
+},
+{
+"cz": "/sportovni-saty/",
+"pl": "/sukienki-sportowe/",
+"sk": "/sportove-saty/"
+},
+{
+"cz": "/dziny/",
+"pl": "/jeansy/",
+"sk": "/rifle/"
+},
+{
+"cz": "/kalhoty-2/",
+"pl": "/spodnie-2/",
+"sk": "/nohavice-3/"
+},
+{
+"cz": "/leginy/",
+"pl": "/legginsy/",
+"sk": "/leginy/"
+},
+{
+"cz": "/teplaky/",
+"pl": "/spodnie-dresowe/",
+"sk": "/teplaky/"
+},
+{
+"cz": "/soupravy-komplety-2/",
+"pl": "/komplety-zestawy-2/",
+"sk": "/supravy-komplety-2/"
+},
+{
+"cz": "/saka-blazery/",
+"pl": "/marynarki-blezery/",
+"sk": "/saka-blazery/"
+},
+{
+"cz": "/riflove-bundy/",
+"pl": "/kurtki-jeansowe/",
+"sk": "/riflove-bundy/"
+},
+{
+"cz": "/prechodne-bundy/",
+"pl": "/kurtki-przejsciowe/",
+"sk": "/prechodne-bundy/"
+},
+{
+"cz": "/zimni-bundy/",
+"pl": "/kurtki-zimowe/",
+"sk": "/zimne-bundy/"
+},
+{
+"cz": "/sukne/",
+"pl": "/spodnice/",
+"sk": "/sukne/"
+},
+{
+"cz": "/kratasy/",
+"pl": "/spodenki/",
+"sk": "/kratasy/"
+},
+{
+"cz": "/tenisky/",
+"pl": "/sneakersy/",
+"sk": "/tenisky/"
+},
+{
+"cz": "/sandalky/",
+"pl": "/sandaly/",
+"sk": "/sandalky/"
+},
+{
+"cz": "/pantofle/",
+"pl": "/klapki/",
+"sk": "/slapky/"
+},
+{
+"cz": "/boty-na-podpatku/",
+"pl": "/buty-na-obcasie/",
+"sk": "/topanky-na-podpatku/"
+},
+{
+"cz": "/kotnikove-boty/",
+"pl": "/botki/",
+"sk": "/clenkova-obuv/"
+},
+{
+"cz": "/kozacky/",
+"pl": "/kozaki/",
+"sk": "/cizmy/"
+},
+{
+"cz": "/kabelky/",
+"pl": "/torebki/",
+"sk": "/kabelky/"
+},
+{
+"cz": "/batohy/",
+"pl": "/plecaki/",
+"sk": "/batohy/"
+},
+{
+"cz": "/ledvinky/",
+"pl": "/nerki/",
+"sk": "/ladvinky/"
+},
+{
+"cz": "/pasky/",
+"pl": "/paski/",
+"sk": "/opasky/"
+},
+{
+"cz": "/klobouky/",
+"pl": "/kapelusze/",
+"sk": "/klobuky/"
+},
+{
+"cz": "/zimni-doplnky/",
+"pl": "/zimowe-dodatki/",
+"sk": "/zimne-doplnky/"
+},
+{
+"cz": "/ostatni-doplnky/",
+"pl": "/pozostale-dodatki/",
+"sk": "/ostatne-doplnky/"
+},
+{
+"cz": "/body/",
+"pl": "/body/",
+"sk": "/body/"
+},
+{
+"cz": "/overaly/",
+"pl": "/kombinezony/",
+"sk": "/overaly/"
+},
+{
+"cz": "/polobotky/",
+"pl": "/polbuty/",
+"sk": "/damske-poltopanky/"
+},
+{
+"cz": "/sukne-soupravy-komplety/",
+"pl": "/spodnice-komplety-zestawy/",
+"sk": "/sukne-supravy-komplety/"
+},
+{
+"cz": "/darkovy-poukaz/",
+"pl": "/bon-podarunkowy/",
+"sk": "/darcekovy-poukaz/"
+},
+{
+"cz": "/karovane-kabatky/",
+"pl": "/plaszcze-w-krate/",
+"sk": "/kockovane-kabaty/"
+},
+{
+"cz": "/soupravy/",
+"pl": "/zestawy/",
+"sk": "/supravy/"
+},
+{
+"cz": "/saty-pro-druzicky/",
+"pl": "/sukienki-dla-druhen/",
+"sk": "/saty-pre-druzicky/"
+},
+{
+"cz": "/jarni-kabaty/",
+"pl": "/plaszcze-wiosenne/",
+"sk": "/jarne-kabaty/"
+},
+{
+"cz": "/cerne-kabaty/",
+"pl": "/czarne-plaszcze/",
+"sk": "/cierne-kabaty/"
+},
+{
+"cz": "/ruzove-kabaty/",
+"pl": "/rozowe-plaszcze/",
+"sk": "/ruzove-kabaty/"
+},
+{
+"cz": "/hnede-kabaty/",
+"pl": "/brazowe-plaszcze/",
+"sk": "/hnede-kabaty/"
+},
+{
+"cz": "/karovana-saka/",
+"pl": "/marynarki-w-krate/",
+"sk": "/karovane-saka/"
+},
+{
+"cz": "/cerna-saka/",
+"pl": "/czarne-marynarki/",
+"sk": "/cierne-saka/"
+},
+{
+"cz": "/umele-kozesinove-vesty/",
+"pl": "/kamizelki-ze-sztucznego-futerka/",
+"sk": "/umele-kozusinove-vesty/"
+},
+{
+"cz": "/riflove-vesty/",
+"pl": "/kamizelki-jeansowe/",
+"sk": "/riflove-vesty/"
+},
+{
+"cz": "/kozenkove-bundy/",
+"pl": "/kurtki-ze-skory-ekologicznej/",
+"sk": "/kozenkove-bundy/"
+},
+{
+"cz": "/prechodne-prosivane-bundy/",
+"pl": "/przejsciowe-kurtki-pikowane/",
+"sk": "/prechodne-presivane-bundy/"
+},
+{
+"cz": "/zimni-bundy-s-kozesinou/",
+"pl": "/kurtki-zimowe-z-futerkiem/",
+"sk": "/zimne-bundy-s-kozusinou/"
+},
+{
+"cz": "/kozenkove-vesty/",
+"pl": "/kamizelki-ze-skory-ekologicznej/",
+"sk": "/kozenkove-vesty/"
+},
+{
+"cz": "/prosivane-vesty/",
+"pl": "/kamizelki-pikowane/",
+"sk": "/presivane-vesty/"
+},
+{
+"cz": "/maturitni-saty/",
+"pl": "/sukienki-na-studniowke/",
+"sk": "/saty-na-stuzkovu/"
+},
+{
+"cz": "/dlouhe-cardigany/",
+"pl": "/dlugie-kardigany/",
+"sk": "/dlhe-cardigany/"
+},
+{
+"cz": "/dlouhe-svetry/",
+"pl": "/dlugie-swetry/",
+"sk": "/dlhe-svetre/"
+},
+{
+"cz": "/pletene-svetry/",
+"pl": "/swetry-dzianinowe/",
+"sk": "/strikovane-pletene-svetre/"
+},
+{
+"cz": "/svetry-s-knofliky/",
+"pl": "/swetry-z-guzikami/",
+"sk": "/svetre-na-gombiky/"
+},
+{
+"cz": "/mikiny-dlouhe/",
+"pl": "/dlugie-bluzy/",
+"sk": "/dlhe-mikiny/"
+},
+{
+"cz": "/oversize-mikiny/",
+"pl": "/bluzy-oversize/",
+"sk": "/oversize-mikiny/"
+},
+{
+"cz": "/mikinove-saty/",
+"pl": "/sukienki-typu-bluza/",
+"sk": "/mikinove-saty/"
+},
+{
+"cz": "/mikiny-s-kapuci/",
+"pl": "/bluzy-z-kapturem/",
+"sk": "/mikiny-s-kapucnou/"
+},
+{
+"cz": "/mikiny-na-zip/",
+"pl": "/bluzy-na-zamek/",
+"sk": "/mikiny-zips/"
+},
+{
+"cz": "/cerne-mikiny/",
+"pl": "/czarne-bluzy/",
+"sk": "/cierne-mikiny/"
+},
+{
+"cz": "/ruzove-mikiny/",
+"pl": "/rozowe-bluzy/",
+"sk": "/ruzove-mikiny/"
+},
+{
+"cz": "/bile-mikiny/",
+"pl": "/biale-bluzy/",
+"sk": "/biele-mikiny/"
+},
+{
+"cz": "/teplakove-soupravy/",
+"pl": "/komplety-dresowe/",
+"sk": "/teplakove-supravy/"
+},
+{
+"cz": "/moderni-teplkove-soupravy/",
+"pl": "/nowoczesne-komplety-dresowe/",
+"sk": "/moderne-teplakove-supravy/"
+},
+{
+"cz": "/elegantni-teplakove-soupravy/",
+"pl": "/eleganckie-komplety-dresowe/",
+"sk": "/elegantne-teplakove-supravy/"
+},
+{
+"cz": "/spolocenske-topy/",
+"pl": "/topy-na-specjalne-okazje/",
+"sk": "/spolocenske-topy/"
+},
+{
+"cz": "/topy-na-ples/",
+"pl": "/topy-na-bal/",
+"sk": "/topy-na-ples/"
+},
+{
+"cz": "/topy-na-svatbu/",
+"pl": "/topy-na-wesele/",
+"sk": "/topy-na-svadbu/"
+},
+{
+"cz": "/luxusni-topy/",
+"pl": "/luksusowe-topy/",
+"sk": "/luxusne-topy/"
+},
+{
+"cz": "/prodlouzena-tricka/",
+"pl": "/t-shirty-z-przedluzonym-krojem/",
+"sk": "/predlzene-tricka/"
+},
+{
+"cz": "/cerna-tricka/",
+"pl": "/czarne-t-shirty/",
+"sk": "/cierne-tricka/"
+},
+{
+"cz": "/riflove-kosile/",
+"pl": "/koszule-jeansowe/",
+"sk": "/riflove-kosele/"
+},
+{
+"cz": "/elegantni-kosile-halenky/",
+"pl": "/eleganckie-koszule-bluzki/",
+"sk": "/elegantne-kosele-bluzky/"
+},
+{
+"cz": "/body-s-volanem/",
+"pl": "/body-z-falbana/",
+"sk": "/body-s-volanom/"
+},
+{
+"cz": "/saty-na-ples/",
+"pl": "/sukienki-na-bal/",
+"sk": "/saty-na-ples/"
+},
+{
+"cz": "/dlouhe-saty-na-svatbu/",
+"pl": "/dlugie-sukienki-na-wesele/",
+"sk": "/dlhe-saty-na-svadbu/"
+},
+{
+"cz": "/saty-s-volanem/",
+"pl": "/sukienki-z-falbana/",
+"sk": "/saty-s-volanom/"
+},
+{
+"cz": "/letni-saty/",
+"pl": "/letnie-sukienki/",
+"sk": "/letne-saty/"
+},
+{
+"cz": "/riflove-saty-ramienka/",
+"pl": "/sukienki-jeansowe-na-ramiaczkach/",
+"sk": "/riflove-saty-ramienka/"
+},
+{
+"cz": "/riflove-saty-sle/",
+"pl": "/sukienki-jeansowe-na-szelkach/",
+"sk": "/riflove-saty-traky/"
+},
+{
+"cz": "/bile-kosilove-saty/",
+"pl": "/biale-sukienki-koszulowe/",
+"sk": "/biele-koselove-saty/"
+},
+{
+"cz": "/riflove-sukne/",
+"pl": "/spodnice-jeansowe/",
+"sk": "/riflove-sukne/"
+},
+{
+"cz": "/bile-saty/",
+"pl": "/biale-sukienki/",
+"sk": "/biele-saty/"
+},
+{
+"cz": "/maxi-saty/",
+"pl": "/sukienki-maxi/",
+"sk": "/maxi-saty/"
+},
+{
+"cz": "/spolocenske-sukne/",
+"pl": "/spodnice-wizytowe/",
+"sk": "/spolocenske-sukne/"
+},
+{
+"cz": "/tylove-sukne/",
+"pl": "/spodnice-tiulowe/",
+"sk": "/tylove-sukne/"
+},
+{
+"cz": "/plisovane-sukne/",
+"pl": "/spodnice-plisowane/",
+"sk": "/plisovane-sukne/"
+},
+{
+"cz": "/letni-sukne/",
+"pl": "/letnie-spodnice/",
+"sk": "/letne-sukne/"
+},
+{
+"cz": "/ackove-sukne/",
+"pl": "/spodnice-trapezowe/",
+"sk": "/ackove-sukne/"
+},
+{
+"cz": "/elegantni-sukne/",
+"pl": "/eleganckie-spodnice/",
+"sk": "/elegantne-sukne/"
+},
+{
+"cz": "/plesove-sukne/",
+"pl": "/spodnice-na-bal/",
+"sk": "/sukne-na-ples/"
+},
+{
+"cz": "/retro-sukne/",
+"pl": "/spodnice-retro/",
+"sk": "/retro-sukne/"
+},
+{
+"cz": "/sukne-s-volanem/",
+"pl": "/spodnice-z-falbana/",
+"sk": "/sukne-s-volanom/"
+},
+{
+"cz": "/svetrove-saty-2/",
+"pl": "/sukienki-swetrowe-2/",
+"sk": "/svetrove-saty-2/"
+},
+{
+"cz": "/cargo-kalhoty/",
+"pl": "/spodnie-cargo/",
+"sk": "/cargo-nohavice/"
+},
+{
+"cz": "/kozenkove-kalhoty/",
+"pl": "/spodnie-ze-skory-ekologicznej/",
+"sk": "/kozenkove-nohavice/"
+},
+{
+"cz": "/roztrhane-dziny/",
+"pl": "/jeansy-z-dziurami/",
+"sk": "/roztrhane-rifle/"
+},
+{
+"cz": "/dziny-vysoky-pas/",
+"pl": "/jeansy-z-wysokim-stanem/",
+"sk": "/rifle-vysoky-pas/"
+},
+{
+"cz": "/kalhoty-vysoky-pas/",
+"pl": "/spodnie-z-wysokim-stanem/",
+"sk": "/nohavice-vysoky-pas/"
+},
+{
+"cz": "/letni-kalhoty/",
+"pl": "/letnie-spodnie/",
+"sk": "/letne-nohavice/"
+},
+{
+"cz": "/kapsacove-kalhoty/",
+"pl": "/spodnie-bojowki/",
+"sk": "/kapsacove-nohavice/"
+},
+{
+"cz": "/bile-kalhoty/",
+"pl": "/biale-spodnie/",
+"sk": "/biele-nohavice/"
+},
+{
+"cz": "/cerne-kalhoty/",
+"pl": "/czarne-spodnie/",
+"sk": "/cierne-nohavice/"
+},
+{
+"cz": "/elegantni-kalhoty/",
+"pl": "/eleganckie-spodnie/",
+"sk": "/elegantne-nohavice/"
+},
+{
+"cz": "/cerne-leginy/",
+"pl": "/czarne-legginsy/",
+"sk": "/cierne-leginy/"
+},
+{
+"cz": "/damske-elegantni-teplaky/",
+"pl": "/eleganckie-spodnie-dresowe/",
+"sk": "/damske-elegantne-teplaky/"
+},
+{
+"cz": "/riflove-kratasy/",
+"pl": "/jeansowe-spodenki/",
+"sk": "/riflove-kratasy/"
+},
+{
+"cz": "/elegantni-overaly/",
+"pl": "/eleganckie-kombinezony/",
+"sk": "/elegantne-overaly/"
+},
+{
+"cz": "/zimni-obuv/",
+"pl": "/obuwie-zimowe/",
+"sk": "/zimna-obuv/"
+},
+{
+"cz": "/sportovni-obuv/",
+"pl": "/obuwie-sportowe/",
+"sk": "/sportova-obuv/"
+},
+{
+"cz": "/vychazkova-obuv/",
+"pl": "/obuwie-codzienne/",
+"sk": "/vychadzkova-obuv/"
+},
+{
+"cz": "/tenisky-na-platforme/",
+"pl": "/sneakersy-na-platformie/",
+"sk": "/tenisky-na-platforme/"
+},
+{
+"cz": "/bile-tenisky/",
+"pl": "/biale-sneakersy/",
+"sk": "/biele-tenisky/"
+},
+{
+"cz": "/sandaly-na-podpatku/",
+"pl": "/sandaly-na-obcasie/",
+"sk": "/sandale-na-opatku/"
+},
+{
+"cz": "/sandaly-na-vysokem-podpatku/",
+"pl": "/sandaly-na-wysokim-obcasie/",
+"sk": "/sandale-na-vysokom-opatku/"
+},
+{
+"cz": "/sandaly-na-nizkem-podpatku/",
+"pl": "/sandaly-na-niskim-obcasie/",
+"sk": "/sandale-na-nizkom-opatku/"
+},
+{
+"cz": "/zlate-sandaly/",
+"pl": "/zlote-sandaly/",
+"sk": "/zlate-sandale/"
+},
+{
+"cz": "/letni-sandaly/",
+"pl": "/letnie-sandaly/",
+"sk": "/letne-sandale/"
+},
+{
+"cz": "/stribrne-sandaly/",
+"pl": "/srebrne-sandaly/",
+"sk": "/strieborne-sandale/"
+},
+{
+"cz": "/cerne-sandaly/",
+"pl": "/czarne-sandaly/",
+"sk": "/cierne-sandale/"
+},
+{
+"cz": "/zlute-sandaly/",
+"pl": "/zolte-sandaly/",
+"sk": "/zlte-sandale/"
+},
+{
+"cz": "/ruzove-sandaly/",
+"pl": "/rozowe-sandaly/",
+"sk": "/ruzove-sandale/"
+},
+{
+"cz": "/bezove-sandaly/",
+"pl": "/bezowe-sandaly/",
+"sk": "/bezove-sandale/"
+},
+{
+"cz": "/sandaly-na-platforme/",
+"pl": "/sandaly-na-platformie/",
+"sk": "/sandale-na-platforme/"
+},
+{
+"cz": "/kotnikove-kozacky/",
+"pl": "/kozaki-za-kostke/",
+"sk": "/clenkove-cizmy/"
+},
+{
+"cz": "/vysoke-kozacky/",
+"pl": "/wysokie-kozaki/",
+"sk": "/vysoke-cizmy/"
+},
+{
+"cz": "/podzimni-kozacky/",
+"pl": "/kozaki-jesienne/",
+"sk": "/jesenne-cizmy/"
+},
+{
+"cz": "/jarni-podzimni-boty/",
+"pl": "/buty-wiosenne-jesienne/",
+"sk": "/jarne-jesenne-topanky/"
+},
+{
+"cz": "/crossbody-kabelky/",
+"pl": "/torebki-crossbody/",
+"sk": "/crossbody-kabelky/"
+},
+{
+"cz": "/kozenkove-kabelky/",
+"pl": "/torebki-ze-skory-ekologicznej/",
+"sk": "/kozenkove-kabelky/"
+},
+{
+"cz": "/psanicka/",
+"pl": "/kopertowki/",
+"sk": "/listove-kabelky/"
+},
+{
+"cz": "/male-kabelky/",
+"pl": "/male-torebki/",
+"sk": "/male-kabelky/"
+},
+{
+"cz": "/luxusni-kabelky/",
+"pl": "/luksusowe-torebki/",
+"sk": "/luxusne-kabelky/"
+},
+{
+"cz": "/kabelky-pres-rameno/",
+"pl": "/torebki-na-ramie/",
+"sk": "/kabelky-cez-plece/"
+},
+{
+"cz": "/letni-kabelky/",
+"pl": "/letnie-torebki/",
+"sk": "/letne-kabelky/"
+},
+{
+"cz": "/proutene-kabelky/",
+"pl": "/torebki-plecione/",
+"sk": "/prutene-kabelky/"
+},
+{
+"cz": "/cerne-kabelky/",
+"pl": "/czarne-torebki/",
+"sk": "/cierne-kabelky/"
+},
+{
+"cz": "/bile-kabelky/",
+"pl": "/biale-torebki/",
+"sk": "/biele-kabelky/"
+},
+{
+"cz": "/bezove-kabelky/",
+"pl": "/bezowe-torebki/",
+"sk": "/bezove-kabelky/"
+},
+{
+"cz": "/siroke-pasky/",
+"pl": "/szerokie-paski/",
+"sk": "/siroke-opasky/"
+},
+{
+"cz": "/prsteny/",
+"pl": "/pierscionki/",
+"sk": "/prstene/"
+},
+{
+"cz": "/naramky/",
+"pl": "/bransoletki/",
+"sk": "/naramky/"
+},
+{
+"cz": "/nahrdelniky/",
+"pl": "/naszyjniki/",
+"sk": "/nahrdelniky/"
+},
+{
+"cz": "/vanocni-obleceni/",
+"pl": "/odziez-swiateczna/",
+"sk": "/vianocne-oblecenie/"
+},
+{
+"cz": "/slevy/",
+"pl": "/rabaty/",
+"sk": "/zlavy/"
+},
+{
+"cz": "/saty-a-sukne/",
+"pl": "/sukienki-i-spodnice/",
+"sk": "/saty-a-sukne/"
+},
+{
+"cz": "/kabaty-a-bundy/",
+"pl": "/plaszcze-i-kurtki/",
+"sk": "/kabaty-a-bundy/"
+},
+{
+"cz": "/saka-a-blejzry/",
+"pl": "/marynarki-i-blezery/",
+"sk": "/saka-a-blejzre/"
+},
+{
+"cz": "/svetry-a-mikiny/",
+"pl": "/bluzy-i-swetry/",
+"sk": "/svetre-a-mikiny/"
+},
+{
+"cz": "/soupravy-a-komplety/",
+"pl": "/komplety-i-zestawy/",
+"sk": "/supravy-a-komplety/"
+},
+{
+"cz": "/kalhoty-a-dziny/",
+"pl": "/spodnie-i-jeansy/",
+"sk": "/nohavice-a-rifle/"
+},
+{
+"cz": "/topy-3/",
+"pl": "/topy-3/",
+"sk": "/topy-2/"
+},
+{
+"cz": "/obuv-2/",
+"pl": "/obuwie-2/",
+"sk": "/obuv-2/"
+},
+{
+"cz": "/doplnky-2/",
+"pl": "/dodatki-2/",
+"sk": "/doplnky-2/"
+},
+{
+"cz": "/kratasy-2/",
+"pl": "/spodnie-2-2/",
+"sk": "/kratasy-2/"
+},
+{
+"cz": "/bestsellery/",
+"pl": "/bestsellery/",
+"sk": "/bestsellery/"
+},
+{
+"cz": "/boho-svatba/",
+"pl": "/wesele-boho/",
+"sk": "/boho-svadba/"
+},
+{
+"cz": "/preppy-blue/",
+"pl": "/preppy-blue/",
+"sk": "/preppy-blue/"
+},
+{
+"cz": "/glamour-svatba/",
+"pl": "/wesele-glamour/",
+"sk": "/glamour-svadba/"
+},
+{
+"cz": "/santorini-vibes/",
+"pl": "/santorini-vibes/",
+"sk": "/santorini-vibes/"
+},
+{
+"cz": "/pastelova-svatba/",
+"pl": "/pastelowe-wesele/",
+"sk": "/pastelova-svadba/"
+},
+{
+"cz": "/luxusni-svatba/",
+"pl": "/luksusowe-wesele/",
+"sk": "/luxusna-svadba/"
+},
+{
+"cz": "/green-nature/",
+"pl": "/green-nature/",
+"sk": "/green-nature/"
+},
+{
+"cz": "/druzicky/",
+"pl": "/druhny/",
+"sk": "/druzicky/"
+},
+{
+"cz": "/premiova-kolekce/",
+"pl": "/kolekcja-premium/"
+},
+{
+"cz": "/letni-doplnky/",
+"pl": "/letnie-dodatki/",
+"sk": "/letne-doplnky/"
+},
+{
+"cz": "/new-in/",
+"pl": "/new-in/",
+"sk": "/new-in/"
+},
+{
+"cz": "/obuv-a-doplnky/",
+"pl": "/obuwie-i-dodatki/",
+"sk": "/obuv-a-doplnky/"
+},
+{
+"cz": "/black-friday/",
+"pl": "/black-friday/",
+"sk": "/black-friday/"
+},
+{
+"cz": "/trpytive-saty/",
+"pl": "/blyszczace-sukienki/",
+"sk": "/trblietave-saty/"
+},
+{
+"cz": "/spolecenske-saty/",
+"pl": "/sukienki-wizytowe/",
+"sk": "/spolocenske-saty/"
+},
+{
+"cz": "/koktejlove-saty/",
+"pl": "/sukienki-koktajlowe/",
+"sk": "/koktailove-saty/"
+},
+{
+"cz": "/siroke-dziny/",
+"pl": "/szerokie-jeansy/",
+"sk": "/siroke-dzinsy/"
+},
+{
+"cz": "/siroke-kalhoty/",
+"pl": "/szerokie-spodnie/",
+"sk": "/siroke-nohavice/"
+},
+{
+"cz": "/valentyn/",
+"pl": "/walentynki/",
+"sk": "/valentin/"
+},
+{
+"cz": "/basic/",
+"pl": "/basic/",
+"sk": "/basic/"
+},
+{
+"cz": "/basic-topy/",
+"pl": "/basic-topy/",
+"sk": "/basic-topy/"
+},
+{
+"cz": "/basic-kalhoty/",
+"pl": "/basic-spodnie/",
+"sk": "/basic-nohavice/"
+},
+{
+"cz": "/basic-saty/",
+"pl": "/basic-sukienki/",
+"sk": "/basic-saty/"
+},
+{
+"cz": "/basic-overaly/",
+"pl": "/basic-kombinezony/",
+"sk": "/basic-overaly/"
+},
+{
+"cz": "/basic-svetry/",
+"pl": "/basic-swetry/",
+"sk": "/basic-svetre/"
+},
+{
+"cz": "/basic-kabaty/",
+"pl": "/basic-plaszcze/",
+"sk": "/basic-kabaty/"
+},
+{
+"cz": "/basic-soupravy-a-komplety/",
+"pl": "/basic-komplety-i-zestawy/",
+"sk": "/basic-supravy-a-komplety/"
+},
+{
+"cz": "/basic-tilka/",
+"pl": "/basic-koszulki-na-ramiaczkach/",
+"sk": "/basic-tielka/"
+},
+{
+"cz": "/basic-body/",
+"pl": "/basic-body/",
+"sk": "/basic-body/"
+},
+{
+"cz": "/basic-tricka-s-dlouhym-rukavem/",
+"pl": "/basic-t-shirty-z-dlugim-rekawem/",
+"sk": "/basic-tricka-s-dlhym-rukavom/"
+},
+{
+"cz": "/basic-elegantni-topy/",
+"pl": "/basic-eleganckie-topy/",
+"sk": "/basic-elegantne-topy/"
+},
+{
+"cz": "/basic-tricka-s-kratkym-rukavem/",
+"pl": "/basic-t-shirty-z-krotkim-rekawem/",
+"sk": "/basic-tricka-s-kratkym-rukavom/"
+},
+{
+"cz": "/basic-crop-topy/",
+"pl": "/basic-crop-topy/",
+"sk": "/basic-crop-topy/"
+},
+{
+"cz": "/basic-kosile/",
+"pl": "/basic-koszule/",
+"sk": "/basic-kosele/"
+},
+{
+"cz": "/basic-leginy/",
+"pl": "/basic-legginsy/",
+"sk": "/basic-leginy/"
+},
+{
+"cz": "/basic-kalhoty-a-dziny/",
+"pl": "/basic-spodnie-i-jeansy/",
+"sk": "/basic-nohavice-a-dzinsy/"
+},
+{
+"cz": "/basic-kratasy/",
+"pl": "/basic-spodenki/",
+"sk": "/basic-kratasy/"
+},
+{
+"cz": "/basic-teplaky/",
+"pl": "/basic-spodnie-dresowe/",
+"sk": "/basic-teplaky/"
+},
+{
+"cz": "/basic-kratke-saty/",
+"pl": "/basic-krotkie-sukienki/",
+"sk": "/basic-kratke-saty/"
+},
+{
+"cz": "/basic-dlouhe-saty/",
+"pl": "/basic-dlugie-sukienki/",
+"sk": "/basic-dlhe-saty/"
+},
+{
+"cz": "/basic-kosilove-saty/",
+"pl": "/basic-sukienki-koszulowe/",
+"sk": "/basic-koselove-saty/"
+},
+{
+"cz": "/basic-elegantni-saty/",
+"pl": "/basic-eleganckie-sukienki/",
+"sk": "/basic-elegantne-saty/"
+},
+{
+"cz": "/basic-tuniky/",
+"pl": "/basic-tuniki/",
+"sk": "/basic-tuniky/"
+},
+{
+"cz": "/basic-kratke-overaly/",
+"pl": "/basic-krotkie-kombinezony/",
+"sk": "/basic-kratke-overaly/"
+},
+{
+"cz": "/basic-dlouhe-overaly/",
+"pl": "/basic-dlugie-kombinezony/",
+"sk": "/basic-dlhe-overaly/"
+},
+{
+"cz": "/basic-komplety-se-sukni/",
+"pl": "/basic-komplety-ze-spodnica/",
+"sk": "/basic-komplety-so-suknou/"
+},
+{
+"cz": "/dzinove-obleceni/",
+"pl": "/odziez-jeansowa/",
+"sk": "/dzinsove-oblecenie/"
+},
+{
+"cz": "/basic-mikiny/",
+"pl": "/basic-bluzy/",
+"sk": "/basic-mikiny/"
+},
+{
+"cz": "/bizuterie/",
+"pl": "/bizuteria/",
+"sk": "/bizuteria/"
+},
+{
+"cz": "/nausnice/",
+"pl": "/kolczyki/",
+"sk": "/nausnice/"
+},
+{
+"cz": "/leopardi-kolekce/",
+"pl": "/kolekcja-leopard/",
+"sk": "/leopardia-kolekcia/"
+},
+{
+"cz": "/basic-obuv/",
+"pl": "/basic-obuwie/",
+"sk": "/basic-obuv/"
+},
+{
+"cz": "/tilka/",
+"pl": "/koszulki-na-ramiaczkach/",
+"sk": "/tielka/"
+},
+{
+"cz": "/saty-na-svatbu/",
+"pl": "/sukienki-na-wesele/",
+"sk": "/saty-na-svadbu/"
+},
+{
+"cz": "/vyprodej/",
+"pl": "/wyprzedaz/",
+"sk": "/vypredaj/"
+},
+{
+"cz": "/don-lemme/",
+"pl": "/don-lemme/",
+"sk": "/don-lemme/"
+},
+{
+"cz": "/saty-na-svatbu-host-svedek/",
+"pl": "/sukienki-na-wesele-dla-gosci-i-swiadkowej/",
+"sk": "/saty-na-svadbu-pre-hosti-a-svedka/"
+},
+{
+"cz": "/saty-na-svatbu-kokteilove/",
+"pl": "/koktajlowe-sukienki-na-wesele/",
+"sk": "/koktejlove-saty-na-svadbu/"
+},
+{
+"cz": "/saty-na-svatbu-jednoduche/",
+"pl": "/klasyczne-sukienki-na-wesele/",
+"sk": "/jednoduche-saty-na-svadbu/"
+},
+{
+"cz": "/spolecenske-saty-na-svatbu-pro-maminky/",
+"pl": "/eleganckie-sukienki-na-wesele-dla-mam/",
+"sk": "/spolocenske-saty-na-svadbu-pre-mamicky/"
+},
+{
+"cz": "/saty-na-svatbu-letni/",
+"pl": "/letnie-sukienki-na-wesele/",
+"sk": "/letne-saty-na-svadbu/"
+},
+{
+"cz": "/saty-na-svatbu-kratke/",
+"pl": "/krotkie-sukienki-na-wesele/",
+"sk": "/kratke-saty-na-svadbu/"
+},
+{
+"cz": "/basic-saka/",
+"pl": "/basic-marynarki/",
+"sk": "/basic-saka/"
+},
+{
+"cz": "/saty-na-svatbu-populnocni/",
+"pl": "/sukienki-dla-panny-mlodej-po-oczepinach/",
+"sk": "/polnocne-saty-pre-nevestu/"
+},
+{
+"cz": "/spolecenske-saty-do-tanecnich/",
+"pl": "/eleganckie-sukienki-na-specjalne-okazje/",
+"sk": "/dievcenske-saty-do-tanecnych/"
+},
+{
+"cz": "/plavky/",
+"pl": "/stroje-kapielowe/",
+"sk": "/plavky/"
+},
+{
+"cz": "/spolecenske-saty-do-divadla/",
+"pl": "/sukienki-do-teatru/",
+"sk": "/spolocenske-saty-do-divadla/"
+},
+{
+"cz": "/krajkove-saty/",
+"pl": "/sukienki-koronkowe/",
+"sk": "/krajkove-saty/"
+},
+{
+"cz": "/teplakove-saty/",
+"pl": "/sukienki-dresowe/",
+"sk": "/teplakove-saty/"
+},
+{
+"cz": "/plazove-saty-a-tuniky/",
+"pl": "/plazowe-sukienki-i-tuniki/",
+"sk": "/plazove-saty-a-tuniky/"
+},
+{
+"cz": "/letni-saty-k-mori/",
+"pl": "/letnie-sukienki-na-plaze/",
+"sk": "/letne-saty-k-moru/"
+},
+{
+"cz": "/muselinove-saty/",
+"pl": "/muslinowe-sukienki/",
+"sk": "/muselinove-saty/"
+},
+{
+"cz": "/vzdusne-letni-saty/",
+"pl": "/przewiewne-letnie-sukienki/",
+"sk": "/vzdusne-letne-saty/"
+},
+{
+"cz": "/letni-saty-na-raminka/",
+"pl": "/letnie-sukienki-na-ramiaczkach/",
+"sk": "/letne-saty-na-ramienka/"
+},
+{
+"cz": "/luxusni-teplakove-soupravy/",
+"pl": "/luksusowe-komplety-dresowe/",
+"sk": "/luxusne-teplakove-supravy/"
+},
+{
+"cz": "/prehozy-pres-plavky/",
+"pl": "/narzutki-plazowe/",
+"sk": "/prikryvky-cez-plavky/"
+},
+{
+"cz": "/nadkolenky/",
+"pl": "/zakolanowki/",
+"sk": "/nadkolienky/"
+},
+{
+"cz": "/broze/",
+"pl": "/broszki/",
+"sk": "/brosne/"
+},
+{
+"cz": "/nazouvaky/",
+"pl": "/buty-wsuwane/",
+"sk": "/nazuvaky/"
+},
+{
+"cz": "/cepice/",
+"pl": "/czapki/",
+"sk": "/ciapka/"
+},
+{
+"cz": "/tehotenske-saty/",
+"pl": "/sukienki-ciazowe/",
+"sk": "/tehotenske-saty/"
+},
+{
+"cz": "/saty-s-kapsami/",
+"pl": "/sukienki-z-kieszeniami/",
+"sk": "/saty-s-vreckami/"
+},
+{
+"cz": "/trickove-saty/",
+"pl": "/sukienki-t-shirtowe/",
+"sk": "/trickove-saty/"
+},
+{
+"cz": "/sportovni-mikiny/",
+"pl": "/bluzy-sportowe/",
+"sk": "/sportove-mikiny/"
+},
+{
+"cz": "/crop-top-mikiny/",
+"pl": "/bluzy-crop-top/",
+"sk": "/crop-top-mikiny/"
+},
+{
+"cz": "/sety-na-cviceni/",
+"pl": "/komplety-sportowe/",
+"sk": "/sety-na-cvicenie/"
+},
+{
+"cz": "/kalhotove-kostymy/",
+"pl": "/komplety-ze-spodniami/",
+"sk": "/nohavicove-kostymy/"
+},
+{
+"cz": "/kostymy-se-sukni/",
+"pl": "/komplety-ze-spodnica/",
+"sk": "/kostymy-so-suknou/"
+},
+{
+"cz": "/kvetinova-kolekce/",
+"pl": "/kolekcja-kwiatowa/",
+"sk": "/kvetinova-kolekcia/"
+},
+{
+"cz": "/boho-kolekce/",
+"pl": "/kolekcja-boho/",
+"sk": "/boho-kolekcia/"
+},
+{
+"cz": "/plavky-jednodilne/",
+"pl": "/jednoczesciowe-stroje-kapielowe/",
+"sk": "/jednodielne-plavky/"
+},
+{
+"cz": "/tricka/",
+"pl": "/damskie-t-shirty/",
+"sk": "/tricka/"
+},
+{
+"cz": "/elegantni-tricka/",
+"pl": "/eleganckie-t-shirty/",
+"sk": "/elegantne-tricka/"
+},
+{
+"cz": "/oversize-tricka/",
+"pl": "/t-shirty-oversize/",
+"sk": "/oversize-tricka/"
+},
+{
+"cz": "/sportovni-a-fitness-tricka/",
+"pl": "/t-shirty-sportowe-i-fitness/",
+"sk": "/sportove-a-fitness-tricka/"
+},
+{
+"cz": "/tricka-s-vystrihem/",
+"pl": "/t-shirty-z-dekoltem/",
+"sk": "/tricka-s-vystrihom/"
+},
+{
+"cz": "/sportovni-kratasy/",
+"pl": "/sportowe-spodenki/",
+"sk": "/sportove-kratasy/"
+},
+{
+"cz": "/cyklisticke-kratasy/",
+"pl": "/kolarki/",
+"sk": "/cyklisticke-kratasy/"
+},
+{
+"cz": "/elegantni-kratasy/",
+"pl": "/eleganckie-spodenki/",
+"sk": "/elegantne-kratasy/"
+},
+{
+"cz": "/sportovni-teplaky/",
+"pl": "/sportowe-spodnie-dresowe/",
+"sk": "/sportove--teplaky/"
+},
+{
+"cz": "/volne-teplaky/",
+"pl": "/luzne-spodnie-dresowe/",
+"sk": "/volne-teplaky/"
+},
+{
+"cz": "/push-up-tvarujici-leginy/",
+"pl": "/modelujace-legginsy-push-up/",
+"sk": "/push-up-tvarujuce-leginy/"
+},
+{
+"cz": "/leskle-leginy/",
+"pl": "/blyszczace-legginsy/",
+"sk": "/leskle-leginy/"
+},
+{
+"cz": "/sportovni-leginy/",
+"pl": "/sportowe-legginsy/",
+"sk": "/sportove-leginy/"
+},
+{
+"cz": "/zebrovane-leginy/",
+"pl": "/legginsy-prazkowane/",
+"sk": "/rebrovane-leginy/"
+},
+{
+"cz": "/leginy-s-rasenim/",
+"pl": "/legginsy-z-marszczeniem/",
+"sk": "/leginy-s-riasenim/"
+},
+{
+"cz": "/damska-saka-k-dzinam/",
+"pl": "/damskie-marynarki-do-jeansow/",
+"sk": "/saka-k-dzinsom/"
+},
+{
+"cz": "/saka-k-satum/",
+"pl": "/marynarki-do-sukienek/",
+"sk": "/saka-k-satam/"
+},
+{
+"cz": "/blejzry/",
+"pl": "/blezery/",
+"sk": "/blejzre/"
+},
+{
+"cz": "/sportovni-saka/",
+"pl": "/sportowe-marynarki/",
+"sk": "/sportove-saka/"
+},
+{
+"cz": "/oversize-saka/",
+"pl": "/marynarki-oversize/",
+"sk": "/oversize-saka/"
+},
+{
+"cz": "/spolecenska-saka/",
+"pl": "/eleganckie-marynarki/",
+"sk": "/spolocenske-saka/"
+},
+{
+"cz": "/kratke-sortky/",
+"pl": "/krotkie-spodenki/",
+"sk": "/kratke-sortky/"
+},
+{
+"cz": "/dvoudilne-plavky/",
+"pl": "/dwuczesciowe-stroje-kapielowe/",
+"sk": "/dvojdielne-plavky/"
+},
+{
+"cz": "/plavky-brazilky/",
+"pl": "/bikini-brazyliany/",
+"sk": "/plavky-brazilky/"
+},
+{
+"cz": "/push-up-plavky/",
+"pl": "/stroje-kapielowe-push-up/"
+},
+{
+"cz": "/plavky-s-vysokym-pasem/",
+"pl": "/stroje-kapielowe-z-wysokim-stanem/",
+"sk": "/plavky-s-vysokym-pasom/"
+},
+{
+"cz": "/bikiny/",
+"pl": "/bikini/",
+"sk": "/bikiny/"
+},
+{
+"cz": "/zimni-kabaty/",
+"pl": "/plaszcze-zimowe/",
+"sk": "/zimne-kabaty/"
+},
+{
+"cz": "/trenckoty/",
+"pl": "/trencze/",
+"sk": "/trenckoty/"
+},
+{
+"cz": "/overaly-spolecenske/",
+"pl": "/eleganckie-kombinezony-2/",
+"sk": "/spolocenske-overaly/"
+},
+{
+"cz": "/overaly-letni/",
+"pl": "/letnie-kombinezony/",
+"sk": "/letne-overaly/"
+},
+{
+"cz": "/overaly-na-svatbu/",
+"pl": "/kombinezony-na-wesele/",
+"sk": "/overaly-na-svadbu/"
+},
+{
+"cz": "/overaly-dzinovy/",
+"pl": "/jeansowe-kombinezony/",
+"sk": "/riflove-overaly/"
+},
+{
+"cz": "/overaly-na-ples/",
+"pl": "/kombinezony-na-bal/",
+"sk": "/overaly-na-ples/"
+},
+{
+"cz": "/overaly-na-zip/",
+"pl": "/kombinezony-na-zamek/",
+"sk": "/overaly-na-zips/"
+},
+{
+"cz": "/overaly-na-cviceni/",
+"pl": "/sportowe-kombinezony/",
+"sk": "/overaly-na-cvicenie/"
+},
+{
+"cz": "/body-krajkove/",
+"pl": "/koronkowe-body/",
+"sk": "/krajkove-body/"
+},
+{
+"cz": "/body-stahovaci/",
+"pl": "/wyszczuplajace-body/",
+"sk": "/stahovacie-body/"
+},
+{
+"cz": "/body-sexy/",
+"pl": "/seksowne-body/",
+"sk": "/sexy-body/"
+},
+{
+"cz": "/body-spolecenske/",
+"pl": "/eleganckie-body/",
+"sk": "/spolocenske-body/"
+},
+{
+"cz": "/body-basic/",
+"pl": "/body-basic/",
+"sk": "/basic-body-2/"
+},
+{
+"cz": "/body-s-vystrihem/",
+"pl": "/body-z-dekoltem/",
+"sk": "/body-s-vystrihom/"
+},
+{
+"cz": "/halenky/",
+"pl": "/bluzki/",
+"sk": "/bluzky/"
+},
+{
+"cz": "/kosile/",
+"pl": "/koszule/",
+"sk": "/kosele/"
+},
+{
+"cz": "/tuniky/",
+"pl": "/tuniki/",
+"sk": "/tuniky/"
+},
+{
+"cz": "/kosile-spolecenske/",
+"pl": "/koszule-wizytowe/",
+"sk": "/spolocenske-kosele/"
+},
+{
+"cz": "/kosile-klasicke/",
+"pl": "/klasyczne-koszule/",
+"sk": "/klasicke-kosele/"
+},
+{
+"cz": "/halenky-letni/",
+"pl": "/letnie-bluzki/",
+"sk": "/letne-bluzky/"
+},
+{
+"cz": "/halenky-spolecenske/",
+"pl": "/bluzki-wizytowe/",
+"sk": "/spolocenske-bluzky/"
+},
+{
+"cz": "/halenky-na-svatbu/",
+"pl": "/bluzki-na-wesele/",
+"sk": "/bluzky-na-svadbu/"
+},
+{
+"cz": "/kosile-elegantni/",
+"pl": "/eleganckie-koszule/",
+"sk": "/elegantne-kosele/"
+},
+{
+"cz": "/halenky-k-leginam/",
+"pl": "/bluzki-do-legginsow/",
+"sk": "/bluzky-k-leginam/"
+},
+{
+"cz": "/halenky-zavinovaci/",
+"pl": "/bluzki-kopertowe/",
+"sk": "/zavinovacie-bluzky/"
+},
+{
+"cz": "/halenky-s-vystrihem/",
+"pl": "/bluzki-z-dekoltem/",
+"sk": "/bluzky-s-vystrihom/"
+},
+{
+"cz": "/topy-na-leto/",
+"pl": "/letnie-topy/",
+"sk": "/topy-na-leto/"
+},
+{
+"cz": "/sportovni-tilka/",
+"pl": "/sportowe-koszulki-na-ramiaczkach/",
+"sk": "/sportove-a-fitness-tielka/"
+},
+{
+"cz": "/volna-tilka/",
+"pl": "/luzne-koszulki-na-ramiaczkach/",
+"sk": "/volne-tielka/"
+},
+{
+"cz": "/elegantni-tilka/",
+"pl": "/eleganckie-koszulki-na-ramiaczkach/",
+"sk": "/elegantne-tielka/"
+},
+{
+"cz": "/tilka-na-leto/",
+"pl": "/letnie-koszulki-na-ramiaczkach/",
+"sk": "/tielka-na-leto/"
+},
+{
+"cz": "/pantofle-letni/",
+"pl": "/letnie-klapki/",
+"sk": "/letne-slapky/"
+},
+{
+"cz": "/domaci-pantofle/",
+"pl": "/kapcie/",
+"sk": "/domace-slapky/"
+},
+{
+"cz": "/gumove-pantofle/",
+"pl": "/gumowe-klapki/",
+"sk": "/gumove-slapky/"
+},
+{
+"cz": "/pantofle-na-klinku/",
+"pl": "/klapki-na-koturnie/",
+"sk": "/slapky-na-kline-a-platforme/"
+},
+{
+"cz": "/elegantni-pantofle/",
+"pl": "/eleganckie-klapki/",
+"sk": "/elegantne-slapky/"
+},
+{
+"cz": "/saty-podzimni-a-zimni/",
+"pl": "/sukienki-jesienne-i-zimowe/",
+"sk": "/jesenne-a-zimne-saty/"
+},
+{
+"cz": "/saty-podzimni/",
+"pl": "/sukienki-jesienne/",
+"sk": "/jesenne-saty/"
+},
+{
+"cz": "/saty-zimni/",
+"pl": "/sukienki-zimowe/",
+"sk": "/zimne-saty/"
+},
+{
+"cz": "/kosilove-saty-letni/",
+"pl": "/letnie-sukienki-koszulowe/",
+"sk": "/letne-koselove-saty/"
+},
+{
+"cz": "/kosilove-saty-sportovni/",
+"pl": "/sportowe-sukienki-koszulowe/",
+"sk": "/sportove-koselove-saty/"
+},
+{
+"cz": "/kosilove-saty-elegantni/",
+"pl": "/eleganckie-sukienki-koszulowe/",
+"sk": "/elegantne-koselove-saty/"
+},
+{
+"cz": "/svetrove-saty-s-rolakem/",
+"pl": "/sukienki-swetrowe-z-golfem/",
+"sk": "/svetrove-saty-s-rolakem/"
+},
+{
+"cz": "/vanocni-svetrove-saty/",
+"pl": "/swiateczne-sukienki-swetrowe/",
+"sk": "/vianocne-svetrove-saty/"
+},
+{
+"cz": "/teplakove-soupravy-sportovni/",
+"pl": "/sportowe-komplety-dresowe/",
+"sk": "/sportove-teplakove-supravy/"
+},
+{
+"cz": "/dlouhe-teplakove-soupravy/",
+"pl": "/komplety-dresowe-dlugie/",
+"sk": "/dlhe-teplakove-supravy/"
+},
+{
+"cz": "/kratke-teplakove-soupravy/",
+"pl": "/komplety-dresowe-krotkie/",
+"sk": "/kratke-teplakove-supravy/"
+},
+{
+"cz": "/cardigany-s-kapuci/",
+"pl": "/kardigany-z-kapturem/",
+"sk": "/kardigany-s-kapucnou/"
+},
+{
+"cz": "/svetry-moderni/",
+"pl": "/nowoczesne-swetry-damskie/",
+"sk": "/moderne-damske-svetre/"
+},
+{
+"cz": "/elegantni-svetry/",
+"pl": "/eleganckie-swetry/",
+"sk": "/elegantni-svetry/"
+},
+{
+"cz": "/bundy/",
+"pl": "/kurtki/",
+"sk": "/bundy/"
+},
+{
+"cz": "/elegantni-bundy/",
+"pl": "/eleganckie-kurtki/",
+"sk": "/elegantne-bundy/"
+},
+{
+"cz": "/letni-bundy/",
+"pl": "/letnie-kurtki/",
+"sk": "/letne-bundy/"
+},
+{
+"cz": "/sportovni-bundy/",
+"pl": "/sportowe-kurtki/",
+"sk": "/sportove-bundy/"
+},
+{
+"cz": "/parky/",
+"pl": "/parki/",
+"sk": "/parky/"
+},
+{
+"cz": "/saty-na-ples-princeznovske/",
+"pl": "/sukienki-ksiezniczki-na-bal/",
+"sk": "/princeznovske-saty-na-ples/"
+},
+{
+"cz": "/saty-na-ples-vecerni/",
+"pl": "/sukienki-wieczorowe-na-bal/",
+"sk": "/vecerne-saty-na-ples/"
+},
+{
+"cz": "/saty-na-ples-elegantni/",
+"pl": "/eleganckie-sukienki-na-bal/",
+"sk": "/elegantne-saty-na-ples/"
+},
+{
+"cz": "/sportovni-saty-letni/",
+"pl": "/letnie-sukienki-sportowe/",
+"sk": "/letne-sportove-saty/"
+},
+{
+"cz": "/maxi-saty-plesove-vecerni/",
+"pl": "/wieczorowe-sukienki-maxi-na-bal/",
+"sk": "/plesove-vecerne-maxi-saty/"
+},
+{
+"cz": "/maxi-saty-boho/",
+"pl": "/sukienki-boho-maxi/",
+"sk": "/boho-maxi-saty/"
+},
+{
+"cz": "/mikinove-saty-s-kapuci/",
+"pl": "/sukienki-z-kapturem/",
+"sk": "/mikinove-saty-s-kapucnou/"
+},
+{
+"cz": "/tehotenske-saty-spolecenske/",
+"pl": "/eleganckie-sukienki-ciazowe/",
+"sk": "/spolocenske-tehotenske-saty/"
+},
+{
+"cz": "/tehotenske-saty-letni/",
+"pl": "/letnie-sukienki-ciazowe/",
+"sk": "/letne-tehotenske-saty/"
+},
+{
+"cz": "/tehotenske-saty-elegantni/",
+"pl": "/eleganckie-sukienki-ciazowe-2/",
+"sk": "/elegantne-tehotenske-saty/"
+},
+{
+"cz": "/bile-saty-jednoduche/",
+"pl": "/klasyczne-biale-sukienki/",
+"sk": "/jednoduche-biele-saty/"
+},
+{
+"cz": "/bile-saty-boho/",
+"pl": "/biale-sukienki-boho/",
+"sk": "/boho-biele-saty/"
+},
+{
+"cz": "/bile-saty-spolecenske/",
+"pl": "/eleganckie-biale-sukienki/",
+"sk": "/spolocenske-biele-saty/"
+},
+{
+"cz": "/cerne-saty/",
+"pl": "/czarne-sukienki/",
+"sk": "/cierne-saty/"
+},
+{
+"cz": "/cerne-saty-male/",
+"pl": "/mala-czarna/",
+"sk": "/male-cierne-saty/"
+},
+{
+"cz": "/cerne-saty-na-pohreb/",
+"pl": "/czarne-sukienki-na-pogrzeb/",
+"sk": "/cierne-saty-na-pohreb/"
+},
+{
+"cz": "/cerne-saty-elegantni/",
+"pl": "/eleganckie-czarne-sukienki/",
+"sk": "/elegantne-cierne-saty/"
+},
+{
+"cz": "/sukne-skladane/",
+"pl": "/spodnice-z-faldami/",
+"sk": "/skladane-sukne/"
+},
+{
+"cz": "/sukne-s-rozparkem/",
+"pl": "/spodnice-z-rozcieciem/",
+"sk": "/sukne-s-razporkom/"
+},
+{
+"cz": "/sukne-zavinovaci/",
+"pl": "/spodnice-kopertowe/",
+"sk": "/zavinovacie-sukne/"
+},
+{
+"cz": "/extra-20-/",
+"pl": "/extra-20-/",
+"sk": "/extra-20-/"
+},
+{
+"cz": "/mikiny-bez-kapuce/",
+"pl": "/bluzy-bez-kaptura/",
+"sk": "/mikiny-bez-kapucne/"
+},
+{
+"cz": "/slevy-30/",
+"pl": "/rabaty-30/",
+"sk": "/zlavy-30/"
+},
+{
+"cz": "/sleva-20/",
+"pl": "/rabat-20/",
+"sk": "/zlavy-20/"
+},
+{
+"cz": "/slevy-40/",
+"pl": "/rabaty-40/",
+"sk": "/zlavy-40/"
+},
+{
+"cz": "/slevy-50/",
+"pl": "/rabaty-50/",
+"sk": "/zlavy-50/"
+},
+{
+"cz": "/slevy-60/",
+"pl": "/rabaty-60/",
+"sk": "/zlavy-60/"
+},
+{
+"cz": "/sleva-15/",
+"pl": "/rabat-15/",
+"sk": "/zlavy-15/"
+},
+{
+"cz": "/slevy-70/",
+"pl": "/rabaty-70/",
+"sk": "/zlavy-70/"
+},
+{
+"cz": "/korzety/",
+"pl": "/gorsety/",
+"sk": "/korzety/"
+},
+{
+"cz": "/korzety-sexy/",
+"pl": "/seksowne-gorsety/",
+"sk": "/sexy-korzety/"
+},
+{
+"cz": "/korzety-pod-prsa/",
+"pl": "/gorsety-pod-biust/",
+"sk": "/korzety-pod-prsia/"
+},
+{
+"cz": "/korzety-spolecenske/",
+"pl": "/eleganckie-gorsety/",
+"sk": "/spolocenske-korzety/"
+},
+{
+"cz": "/korzety-top/",
+"pl": "/topy-gorsetowe/",
+"sk": "/korzetove-topy/"
+},
+{
+"cz": "/kabaty-kozesinove/",
+"pl": "/plaszcze-futerkowe/",
+"sk": "/kozusinove-kabaty/"
+},
+{
+"cz": "/kabaty-elegantni/",
+"pl": "/eleganckie-plaszcze/",
+"sk": "/elegantne-kabaty/"
+},
+{
+"cz": "/kabaty-sportovni/",
+"pl": "/sportowe-plaszcze/",
+"sk": "/sportove-kabaty/"
+},
+{
+"cz": "/kabaty-podzimni/",
+"pl": "/plaszcze-jesienne/",
+"sk": "/jesenne-kabaty/"
+},
+{
+"cz": "/saty-trpytive-party/",
+"pl": "/blyszczace-sukienki-na-impreze/",
+"sk": "/trblietave-saty-na-party/"
+},
+{
+"cz": "/saty-trpytive-ples/",
+"pl": "/blyszczace-sukienki-na-bal/",
+"sk": "/trblietave-plesove-saty/"
+},
+{
+"cz": "/bundy-dzinove-k-satum/",
+"pl": "/kurtki-jeansowe-do-sukienek/",
+"sk": "/dzinsove-bundy-k-satam/"
+},
+{
+"cz": "/obleceni/",
+"pl": "/odziez/",
+"sk": "/oblecenie/"
+},
+{
+"cz": "/kolekce/",
+"pl": "/kolekcje/",
+"sk": "/kolekcia/"
+},
+{
+"cz": "/vanocni-obleceni-saty/",
+"pl": "/swiateczna-odziez-sukienki/",
+"sk": "/vianocne-oblecenie-saty/"
+},
+{
+"cz": "/vanocni-obleceni-svetry/",
+"pl": "/swiateczna-odziez-swetry/",
+"sk": "/vianocne-oblecenie-svetre/"
+},
+{
+"cz": "/vanocni-obleceni-tricka/",
+"pl": "/swiateczna-odziez-t-shirty/",
+"sk": "/vianocne-oblecenie-tricka/"
+},
+{
+"cz": "/vanocni-obleceni-komplety/",
+"pl": "/swiateczna-odziez-komplety/",
+"sk": "/vianocne-oblecenie-komplety/"
+},
+{
+"cz": "/saty-na-svatbu-elegantni/",
+"pl": "/eleganckie-sukienki-na-wesele/",
+"sk": "/saty-na-svadbu-elegantne/"
+},
+{
+"cz": "/leginy-elegantni/",
+"pl": "/eleganckie-legginsy/",
+"sk": "/leginy-elegantne/"
+},
+{
+"cz": "/vanocni-obleceni-ponozky/",
+"pl": "/swiateczna-odziez-skarpetki/",
+"sk": "/vianocne-oblecenie-ponozky/"
+},
+{
+"cz": "/vanocni-obleceni-darky/",
+"pl": "/swiateczna-odziez-prezenty/",
+"sk": "/vianocne-oblecenie-darceky/"
+},
+{
+"cz": "/vanocni-obleceni-podkolenky/",
+"pl": "/swiateczna-odziez-podkolanowki/",
+"sk": "/vianocne-oblecenie-podkolienky/"
+},
+{
+"cz": "/korzety-pres-prsa/",
+"pl": "/gorsety-klasyczne/",
+"sk": "/korzety-cez-prsia--klasicke/"
+},
+{
+"cz": "/burgundy-chic/",
+"pl": "/burgundy-chic/",
+"sk": "/burgundy-chic/"
+},
+{
+"cz": "/saty-na-silvestra/",
+"pl": "/sukienki-na-sylwestra/",
+"sk": "/saty-na-silvestra/"
+},
+{
+"cz": "/zimni-kabaty-elegantni/",
+"pl": "/eleganckie-plaszcze-zimowe/",
+"sk": "/elegantne-zimne-kabaty-2/"
+},
+{
+"cz": "/obuv-valenky/",
+"pl": "/obuwie-walonki/",
+"sk": "/obuv-valenky/"
+},
+{
+"cz": "/v/",
+"pl": "/v/",
+"sk": "/v/"
+},
+{
+"cz": "/vanocni-obleceni-2/",
+"pl": "/odziez-swiateczna-2/",
+"sk": "/vianocne-oblecenie-2/"
+},
+{
+"cz": "/trpytive-obleceni/",
+"pl": "/blyszczaca-odziez/",
+"sk": "/trblietave-oblecenie/"
+},
+{
+"cz": "/trpytive-saty-2/",
+"pl": "/blyszczace-sukienki-2/",
+"sk": "/trblietave-saty-2/"
+},
+{
+"cz": "/trpytive-topy/",
+"pl": "/blyszczace-topy/",
+"sk": "/trblietave-topy/"
+},
+{
+"cz": "/trpytive-svetry-a-mikiny/",
+"pl": "/blyszczace-swetry-i-bluzy/",
+"sk": "/trblietave-svetre-a-mikiny/"
+},
+{
+"cz": "/trpytive-kalhoty/",
+"pl": "/blyszczace-spodnie/",
+"sk": "/trblietave-nohavice/"
+},
+{
+"cz": "/trpytive-kabaty-a-bundy/",
+"pl": "/blyszczace-plaszcze-i-kurtki/",
+"sk": "/trblietave-kabaty-a-bundy/"
+},
+{
+"cz": "/trpytiva-saka-a-blejzry/",
+"pl": "/blyszczace-marynarki-i-blezery/",
+"sk": "/trblietave-saka-a-blejzre/"
+},
+{
+"cz": "/trpytiva-obuv/",
+"pl": "/blyszczace-obuwie/",
+"sk": "/trblietave-topanky/"
+},
+{
+"cz": "/trpytive-overaly/",
+"pl": "/blyszczace-kombinezony/",
+"sk": "/trblietave-overaly/"
+},
+{
+"cz": "/trpytive-sukne/",
+"pl": "/blyszczace-spodnice/",
+"sk": "/trblietave-sukne/"
+},
+{
+"cz": "/silvestrovske-obleceni/",
+"pl": "/odziez-na-sylwestra/",
+"sk": "/silvestrovske-oblecenie/"
+},
+{
+"cz": "/silvestrovske-topy/",
+"pl": "/topy-na-sylwestra/",
+"sk": "/silvestrovske-topy/"
+},
+{
+"cz": "/mikiny-a-svetry-na-silvestra/",
+"pl": "/bluzy-i-swetry-na-sylwestra/",
+"sk": "/silvestrovske-mikiny-a-svetre/"
+},
+{
+"cz": "/silvestrovske-kalhoty/",
+"pl": "/spodnie-na-sylwestra/"
+},
+{
+"cz": "/silvestrovske-kabaty-a-bundy/",
+"pl": "/plaszcze-i-kurtki-na-sylwestra/",
+"sk": "/silvestrovske-kabaty-a-bundy/"
+},
+{
+"cz": "/silvestrovska-obuv/",
+"pl": "/obuwie-na-sylwestra/",
+"sk": "/silvestrovske-topanky/"
+},
+{
+"cz": "/silvestrovske-overaly/",
+"pl": "/kombinezony-na-sylwestra/",
+"sk": "/silvestrovske-overaly/"
+},
+{
+"cz": "/silvestrovske-sukne/",
+"pl": "/spodnice-na-sylwestra/",
+"sk": "/silvestrovske-sukne/"
+},
+{
+"cz": "/rolaky/",
+"pl": "/golfy/",
+"sk": "/rolaky/"
+},
+{
+"cz": "/saty/",
+"pl": "/sukienki/",
+"sk": "/saty/"
+},
+{
+"cz": "/sukne-kolove/",
+"pl": "/spodnice-z-kola/",
+"sk": "/kolesove-sukne/"
+},
+{
+"cz": "/kalhotove-kostymy-vecerni/",
+"pl": "/wieczorowe-komplety-ze-spodniami-na-bal/",
+"sk": "/vecerne-nohavicove-kostymy/"
+},
+{
+"cz": "/kalhotove-kostymy-na-svatbu/",
+"pl": "/komplety-ze-spodniami-na-wesele/",
+"sk": "/nohavicove-kostymy-na-svadbu/"
+},
+{
+"cz": "/maxi-saty-letni/",
+"pl": "/letnie-sukienki-maxi/",
+"sk": "/letne-maxi-saty/"
+},
+{
+"cz": "/maxi-saty-kosilove/",
+"pl": "/sukienki-koszulowe-maxi/",
+"sk": "/koselove-maxi-saty/"
+},
+{
+"cz": "/silonky/",
+"pl": "/rajstopy/",
+"sk": "/silonky/"
+},
+{
+"cz": "/silonky-sitovane/",
+"pl": "/rajstopy-kabaretki/",
+"sk": "/silonky-sitovane/"
+},
+{
+"cz": "/silonky-zateplene/",
+"pl": "/rajstopy-ocieplane/",
+"sk": "/silonky-zateplene/"
+},
+{
+"cz": "/saty-vecerni/",
+"pl": "/sukienki-wieczorowe/",
+"sk": "/vecerne-saty/"
+},
+{
+"cz": "/sportovni-obleceni/",
+"pl": "/odziez-sportowa/",
+"sk": "/sportova-kolekcia/"
+},
+{
+"cz": "/spor-kratasy/",
+"pl": "/spodenki-sportowe/",
+"sk": "/spor-kratasy/"
+},
+{
+"cz": "/spor-saty/",
+"pl": "/sukienki-sportowe-2/",
+"sk": "/sport-saty/"
+},
+{
+"cz": "/spor-kalhoty/",
+"pl": "/spodnie-sportowe/",
+"sk": "/sportove-nohavice/"
+},
+{
+"cz": "/old-money-kolekce/",
+"pl": "/old-money-kolekcja/",
+"sk": "/old-money-kolekcia/"
+},
+{
+"cz": "/saty-svatebni/",
+"pl": "/suknie-slubne/",
+"sk": "/svadobne-saty/"
+},
+{
+"cz": "/savage-collection/",
+"pl": "/savage-collection/",
+"sk": "/savage-collection/"
+},
+{
+"cz": "/podle-vyse-slevy/",
+"pl": "/wedlug-wysokosci-rabatu/",
+"sk": "/podla-vysky-zlavy/"
+},
+{
+"cz": "/pastel-collection/",
+"pl": "/pastel-collection/",
+"sk": "/pastel-collection/"
+},
+{
+"cz": "/muselinova-kolekce/",
+"pl": "/kolekcja-muslinowa/",
+"sk": "/muselinova-kolekcia/"
+},
+{
+"cz": "/overaly-kratasove/",
+"pl": "/kombinezony-z-szortami/",
+"sk": "/kratasove-overaly/"
+},
+{
+"cz": "/santorini-vibes-2/",
+"pl": "/santorini-vibes-2/",
+"sk": "/santorini-vibes-2/"
+},
+{
+"cz": "/ss/",
+"pl": "/sukienki-wizytowe-2/",
+"sk": "/ss/"
+},
+{
+"cz": "/ls/",
+"pl": "/ls/",
+"sk": "/ls/"
+},
+{
+"cz": "/sns/",
+"pl": "/snw/",
+"sk": "/sns/"
+},
+{
+"cz": "/ks/",
+"pl": "/sk-2/"
+},
+{
+"cz": "/plavky-se-sukni/",
+"pl": "/stroje-kapielowe-ze-spodniczka/",
+"sk": "/plavky-so-suknou/"
+},
+{
+"cz": "/dk/",
+"pl": "/pk/",
+"sk": "/dk/"
+},
+{
+"cz": "/neviditelna-kategorie/",
+"pl": "/neviditelna-kategorie/",
+"sk": "/neviditelna/"
+},
+{
+"cz": "/nevidim/",
+"pl": "/nevidim/",
+"sk": "/kategorie-pro-neviditelne-polozky/"
+},
+{
+"cz": "/podprsenky-sportovni/",
+"pl": "/biustonosze-sportowe/",
+"sk": "/sportove-podprsenky/"
+},
+{
+"cz": "/spor-podprsenky/",
+"pl": "/biustonosze-sportowe-2/",
+"sk": "/sport-podprsenky/"
+},
+{
+"cz": "/spor-leginy/",
+"pl": "/legginsy-sportowe/",
+"sk": "/sport-leginy/"
+},
+{
+"cz": "/spor-bundy/",
+"pl": "/kurtki-sportowe/",
+"sk": "/sport-bundy/"
+},
+{
+"cz": "/spor-mikiny/",
+"pl": "/bluzy-sportowe-2/",
+"sk": "/spor-mikiny/"
+},
+{
+"cz": "/spor-tricka/",
+"pl": "/t-shirty-sportowe/",
+"sk": "/sport-tricka/"
+},
+{
+"cz": "/spor-sukne/",
+"pl": "/spodnice-sportowe/",
+"sk": "/sport-sukne/"
+},
+{
+"cz": "/sukne-sportovni/",
+"pl": "/sportowe-spodnice/",
+"sk": "/sukne-sportove/"
+},
+{
+"cz": "/sport-overal/",
+"pl": "/kombinezony-sportowe/",
+"sk": "/spor-overaly/"
+},
+{
+"cz": "/kolekce-active-muse/",
+"pl": "/kolekcja-active-muse/",
+"sk": "/active-muse-kolekcia/"
+},
+{
+"cz": "/tuniky-k-leginam/",
+"pl": "/tuniki-do-legginsow/",
+"sk": "/tuniky-k-leginam/"
+},
+{
+"cz": "/tuniky-spolecenske/",
+"pl": "/eleganckie-tuniki/",
+"sk": "/tuniky-spolocenske/"
+},
+{
+"cz": "/tuniky-pres-plavky/",
+"pl": "/tuniki-plazowe/",
+"sk": "/tuniky-cez-plavky/"
+},
+{
+"cz": "/saty-promoce/",
+"pl": "/sukienki-na-uroczystosc-ukonczenia-studiow/",
+"sk": "/saty-na-promocie/"
+},
+{
+"cz": "/sportovni-doplnky/",
+"pl": "/akcesoria-sportowe-2/"
+},
+{
+"cz": "/sport-doplnky/",
+"pl": "/akcesoria-sportowe/"
+},
+{
+"cz": "/maturitni-saty-host-maminka/",
+"pl": "/sukienki-na-studniowke-dla-mam-i-gosci/",
+"sk": "/saty-na-stuzkovu-pre-mamu/"
+},
+{
+"cz": "/spolecenske-saty-do-tanecnich-divci/",
+"pl": "/dziewczece-sukienki-na-specjalne-okazje/"
+},
+{
+"cz": "/spolecenske-saty-do-tanecnich-maminku/",
+"pl": "/eleganckie-sukienki-dla-mam-na-specjalne-okazje/"
+},
+{
+"cz": "/ostrov-lasky/",
+"pl": "/wyspa-milosci/",
+"sk": "/ostrov-lasky/"
+},
+{
+"cz": "/ponozky/",
+"pl": "/skarpetki/",
+"sk": "/damske-ponozky/"
+},
+{
+"cz": "/vytvaruj-se/",
+"pl": "/wymodeluj-swoja-sylwetke/"
+},
+{
+"cz": "/vytvaruj-se-leginy/",
+"pl": "/wymodeluj-swoja-sylwetke-legginsy/"
+},
+{
+"cz": "/vytvaruj-se-body/",
+"pl": "/wymodeluj-swoja-sylwetke-body/"
+},
+{
+"cz": "/vytvaruj-se-overaly/",
+"pl": "/wymodeluj-swoja-sylwetke-kombinezony/"
+},
+{
+"cz": "/vytvaruj-se-kratasy/",
+"pl": "/wymodeluj-swoja-sylwetke-szorty/"
+},
+{
+"cz": "/znesnaze-pro-e-shopy/",
+"pl": "/znesnaze-pro-e-shopy/"
+},
+{
+"cz": "/saty-vanoc/",
+"pl": "/sukienki-swieta/",
+"sk": "/saty-vanoc/"
+},
+{
+"cz": "/povleceni/",
+"pl": "/posciel/",
+"sk": "/obliecky/"
+},
+{
+"cz": "/2-1/",
+"pl": "/2-1/",
+"sk": "/2-1/"
+},
+{
+"cz": "/povleceni-vanoc/",
+"pl": "/swiateczna-posciel/"
+},
+{
+"cz": "/crop-topy-sportovni/",
+"pl": "/sportowe-crop-topy/",
+"sk": "/sportove-crop-topy/"
+},
+{
+"cz": "/zupany/",
+"pl": "/szlafroki/",
+"sk": "/zupany/"
+},
+{
+"cz": "/saly/",
+"pl": "/szaliki/",
+"sk": "/saly/"
+},
+{
+"cz": "/obuv-lodicky/",
+"pl": "/obuwie-czolenka/",
+"sk": "/obuv-lodicky/"
+},
+{
+"cz": "/home/",
+"pl": "/home/",
+"sk": "/home/"
+},
+{
+"cz": "/vune/",
+"pl": "/zapachy/",
+"sk": "/vone/"
+},
+{
+"cz": "/vune-do-pradla/",
+"pl": "/zapachy-do-prania/",
+"sk": "/vona-do-bielizne/"
+},
+{
+"cz": "/vune-parfemy-na-prani/",
+"pl": "/zapachy-perfumy-do-prania/",
+"sk": "/vona-parfumy-do-prania/"
+},
+{
+"cz": "/vune-avivaz/",
+"pl": "/plyny-do-plukania-tkanin/",
+"sk": "/vona-avivaz/"
+},
+{
+"cz": "/vune-byt/",
+"pl": "/zapachy-dom/",
+"sk": "/vona-byt/"
+},
+{
+"cz": "/vune-difuzer/",
+"pl": "/zapachy-dyfuzor/",
+"sk": "/vona-difuzer/"
+},
+{
+"cz": "/telo/",
+"pl": "/cialo/",
+"sk": "/telo/"
+},
+{
+"cz": "/snehule/",
+"pl": "/sniegowce/",
+"sk": "/snehule/"
+},
+{
+"cz": "/home-darkove-sady/",
+"pl": "/home-zestawy-prezentowe/",
+"sk": "/home-darcekove-sady/"
+},
+{
+"cz": "/penezenky/",
+"pl": "/portfele/",
+"sk": "/penazenky/"
+},
+{
+"cz": "/topy-bolerka/",
+"pl": "/topy-bolerka/",
+"sk": "/topy-bolerka/"
+},
+{
+"cz": "/obuv-baleriny/",
+"pl": "/obuwie-baleriny/",
+"sk": "/obuv-baleriny/"
+},
+{
+"cz": "/sns-2/",
+"pl": "/snw-2/",
+"sk": "/svad/"
+},
+{
+"cz": "/polstarky/",
+"sk": "/vankusiky/"
+},
+{
+"cz": "/papirky/",
+"sk": "/papieriky/"
+},
+{
+"cz": "/gely/",
+"sk": "/gely/"
+},
+{
+"cz": "/cistice/",
+"sk": "/cistiace-prostriedky/"
+},
+{
+"cz": "/vune-do-auta/",
+"sk": "/vona-do-auta/"
+},
+{
+"cz": "/osvezovace-vzduchu/",
+"sk": "/osviezovace-vzduchu/"
+},
+{
+"cz": "/tekute-zehlicky/",
+"sk": "/tekute-zehlicky/"
+},
+{
+"cz": "/vune-do-skrine/"
+},
+{
+"cz": "/upsell-kosik/"
+},
+{
+"cz": "/drobne-darky/"
+},
+{
+"cz": "/darky/"
+},
+{
+"cz": "/vip-list/"
+}
+]
