@@ -52,7 +52,7 @@
   }
 
   function run() {
-    fetch(BASE + "m/" + cur + "/" + shard(path) + ".json", { cache: "force-cache" })
+    fetch(BASE + "m/" + cur + "/" + shard(path) + ".json")
       .then(function (r) { return r.ok ? r.json() : {}; })
       .catch(function () { return {}; })
       .then(function (m) { var a = m[path] || {}; render(a); head(a); });
