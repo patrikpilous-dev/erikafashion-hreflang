@@ -7,7 +7,7 @@ Paruje stranky tri samostatnych Shoptet instanci a vyrobi:
   index.json                           statistika behu
 
 Parovani (CZ je pivot):
-  homepage        napevno
+  homepage        napevno, stejne i prehled blogu /blog/
   kategorie       staticke/kategorie.json (CZ a PL pres GUID z API, CZ a SK z parovani Brani)
                   + doplneni hlasovanim produktu (vychozi kategorie produktu je 1. segment URL)
   produkty        Heureka feedy, kod varianty (ITEM_ID), ITEMGROUP_ID je na kazdem webu jine
@@ -97,7 +97,7 @@ def main():
         prod[k] = d
     print("kody variant ve feedu", {k: len(v) for k, v in prod.items()})
 
-    groups = [{"cz": "/", "sk": "/", "pl": "/"}]
+    groups = [{"cz": "/", "sk": "/", "pl": "/"}, {"cz": "/blog/", "sk": "/blog/", "pl": "/blog/"}]
     pg = {}
     for code, czp in prod["cz"].items():
         g = pg.setdefault(czp, {"cz": czp})
@@ -109,7 +109,7 @@ def main():
     # kategorie: staticke + hlasovani produktu
     cats = load("staticke/kategorie.json", [])
     vote = {k: defaultdict(Counter) for k in ("sk", "pl")}
-    for g in groups[1:]:
+    for g in groups[2:]:
         c1 = "/" + g["cz"].strip("/").split("/")[0] + "/"
         for k in ("sk", "pl"):
             if k in g and g[k].count("/") == 3:
