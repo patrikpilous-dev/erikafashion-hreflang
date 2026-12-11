@@ -155,7 +155,8 @@
 },
 {
 "cz": "/blog/parfem-na-prani-nebo-klasicka-avivaz--v-cem-je-rozdil-a-proc-na-nem-zalezi/",
-"pl": "/blog/perfumy-do-prania-czy-plyn-do-plukania/"
+"pl": "/blog/perfumy-do-prania-czy-plyn-do-plukania/",
+"sk": "/blog/parfum-na-pranie-alebo-avivaz/"
 },
 {
 "cz": "/blog/inspirace--napadite-saty-na-vanocni-foceni/",
@@ -782,47 +783,58 @@
 },
 {
 "cz": "/blog/5-tipu-pro-bezpecne-opalovani/",
-"pl": "/blog/bezpieczne-opalanie/"
+"pl": "/blog/bezpieczne-opalanie/",
+"sk": "/blog/tipy-na-bezpecne-opalovanie/"
 },
 {
 "cz": "/blog/co-oblect-jako-druzicka--ukazeme-vam-ty-nejhezci-saty/",
-"pl": "/blog/sukienki-dla-druhny/"
+"pl": "/blog/sukienki-dla-druhny/",
+"sk": "/blog/saty-pre-druzicku/"
 },
 {
 "cz": "/blog/dokonale-kousky-do-prace/",
-"pl": "/blog/stylizacje-do-pracy/"
+"pl": "/blog/stylizacje-do-pracy/",
+"sk": "/blog/outfity-do-prace/"
 },
 {
 "cz": "/blog/podzimni-tipy--co-by-nemelo-chybet-ve-tve-kosmeticke-tasticce/",
-"pl": "/blog/jesienna-pielegnacja-skory/"
+"pl": "/blog/jesienna-pielegnacja-skory/",
+"sk": "/blog/kozmeticka-tasticka-na-jesen/"
 },
 {
 "cz": "/blog/sera-na-rust-ras--ktera-skutecne-funguji/",
-"pl": "/blog/serum-na-porost-rzes/"
+"pl": "/blog/serum-na-porost-rzes/",
+"sk": "/blog/serum-na-rast-mihalnic/"
 },
 {
 "cz": "/blog/vitamin-c--jaky-ma-vliv-na-plet-a-proc-ho-zaradit-do-pletove-rutiny/",
-"pl": "/blog/witamina-c-na-twarz/"
+"pl": "/blog/witamina-c-na-twarz/",
+"sk": "/blog/vitamin-c-na-plet/"
 },
 {
 "cz": "/blog/jak-spravne-nanaset-samoopalovaci-pripravky--zdrava-a-opalena-pokozka-po-cely-rok/",
-"pl": "/blog/jak-nakladac-samoopalacz/"
+"pl": "/blog/jak-nakladac-samoopalacz/",
+"sk": "/blog/ako-nanasat-samoopalovacie-pripravky/"
 },
 {
 "cz": "/blog/inspirace-na-crop-top-tricka-na-leto/",
-"pl": "/blog/crop-top-stylizacje/"
+"pl": "/blog/crop-top-stylizacje/",
+"sk": "/blog/crop-top-tricka-na-leto/"
 },
 {
 "cz": "/blog/tipy-pro-produktivni-start-dne/",
-"pl": "/blog/poranna-rutyna-self-care/"
+"pl": "/blog/poranna-rutyna-self-care/",
+"sk": "/blog/ranna-rutina-pre-produktivny-den/"
 },
 {
 "cz": "/blog/jak-zabalit-originalne-darek/",
-"pl": "/blog/jak-oryginalnie-zapakowac-prezent/"
+"pl": "/blog/jak-oryginalnie-zapakowac-prezent/",
+"sk": "/blog/ako-originalne-zabalit-darcek/"
 },
 {
 "cz": "/blog/vanocni-inspirace--ty-nejlepsi-darky-pro-ni/",
-"pl": "/blog/prezent-dla-niej-na-swieta/"
+"pl": "/blog/prezent-dla-niej-na-swieta/",
+"sk": "/blog/vianocne-darceky-pre-nu/"
 },
 {
 "cz": "/blog/r---10-veci--ktere-by-nemely-chybet-v-tvem-jarnim-satniku/",
@@ -850,11 +862,13 @@
 },
 {
 "cz": "/blog/nejlepsi-plazove-kousky--aneb-co-si-sbalit-na-dovolenou/",
-"pl": "/blog/co-zabrac-na-plaze/"
+"pl": "/blog/co-zabrac-na-plaze/",
+"sk": "/blog/co-si-zbalit-na-dovolenku/"
 },
 {
 "cz": "/blog/na-vlne-minimalismu/",
-"pl": "/blog/minimalistyczna-garderoba/"
+"pl": "/blog/minimalistyczna-garderoba/",
+"sk": "/blog/minimalisticky-satnik/"
 },
 {
 "cz": "/blog/dejte-prostor-barvam--letosni-kabat-nebude-jen-cerny/",
@@ -871,5 +885,144 @@
 {
 "cz": "/blog/maxi-sukne--trend--ktery-ceka-na-jaro/",
 "pl": "/blog/spodnica-maxi-na-wiosne/"
+},
+{
+"cz": "/blog/s-cim-zazarite--darkove-sety--ktere-potesi-nejen-pod-stromeckem/",
+"pl": "/blog/zestawy-prezentowe-dla-kobiet/",
+"sk": "/blog/darcekove-sety-na-vianoce/"
+},
+{
+"cz": "/blog/vanocni-wishlist-pro-modni-nadsence/",
+"pl": "/blog/prezent-dla-kobiety-kochajacej-mode/",
+"sk": "/blog/vianocny-wishlist-darceky-pre-zeny/"
+},
+{
+"cz": "/blog/podzimni-damske-bundy-a-nove-trendy/",
+"pl": "/blog/kurtki-damskie-na-jesien/",
+"sk": "/blog/jesenne-damske-bundy-trendy/"
+},
+{
+"cz": "/blog/trendy-obuv--kterou-chceme-nosit-v-roce-2024/",
+"pl": "/blog/modne-buty-damskie/",
+"sk": "/blog/trendova-damska-obuv/"
+},
+{
+"cz": "/blog/5-modnich-trendu-jara-2024/",
+"pl": "/blog/modne-trendy-na-wiosne/",
+"sk": "/blog/modne-trendy-na-jar/"
+},
+{
+"cz": "/blog/sezona-vecirku-je-tady--nas-pruvodce-nejvic-chic-outfity/",
+"pl": "/blog/stylizacje-na-impreze-swiateczna/",
+"sk": "/blog/outfity-na-vianocny-vecierok/"
+},
+{
+"cz": "/blog/trendy-doplnky--kombinace--ktere-vysperkuji-tvuj-outfit/",
+"pl": "/blog/modne-dodatki/",
+"sk": "/blog/trendy-doplnky-k-outfitu/"
+},
+{
+"cz": "/blog/podzimni-nail-trends--ktere-musis-vyzkouset/",
+"pl": "/blog/jesienny-manicure/",
+"sk": "/blog/jesenne-trendy-nechtov/"
+},
+{
+"cz": "/blog/trendy-letni-ucesy-do-horkeho-pocasi/",
+"pl": "/blog/modne-fryzury-na-upaly/",
+"sk": "/blog/trendy-letne-ucesy/"
+},
+{
+"cz": "/blog/stylove-jarni-outfity--to-nejlepsi-z-nasi-nabidky/",
+"pl": "/blog/wiosenne-stylizacje/",
+"sk": "/blog/stylove-jarne-outfity/"
+},
+{
+"cz": "/blog/trendy-vycesane-oboci--jednoduche-triky-jak-dosahnout-nejlepsiho-vysledku/",
+"pl": "/blog/wyczesane-brwi/",
+"sk": "/blog/ako-na-vycesane-obocie/"
+},
+{
+"cz": "/blog/trendy-zkracovani--jarni-kabatky--bombery-i-kratke-trenckoty/",
+"pl": "/blog/krotkie-kurtki-na-wiosne/"
+},
+{
+"cz": "/blog/dziny--ktere-ovladnou-letosni-rok/",
+"pl": "/blog/modne-jeansy-damskie/"
+},
+{
+"cz": "/blog/barvy-jara--zacni-je-nosit-uz-ted/",
+"pl": "/blog/modne-kolory-na-wiosne/"
+},
+{
+"cz": "/blog/5-party-tipu--ve-kterych-zazarite/",
+"pl": "/blog/stylizacje-na-impreze/"
+},
+{
+"cz": "/blog/kabaty--ktere-ovladnou-letosni-zimu/",
+"pl": "/blog/modne-plaszcze-na-zime/"
+},
+{
+"cz": "/blog/tipy-na-vanocni-darky--ktere-se-vejdou-do-vaseho-rozpoctu/",
+"pl": "/blog/pomysly-na-prezenty-swiateczne/"
+},
+{
+"cz": "/blog/modni-trendy-pro-podzim-2022--kterym-davame-zelenou/",
+"pl": "/blog/modne-trendy-na-jesien/"
+},
+{
+"cz": "/blog/kovbojske-boty-vladnou-podzimu/",
+"pl": "/blog/jak-nosic-kowbojki/"
+},
+{
+"cz": "/blog/maxi-saty--ktere-ovladnou-leto/",
+"pl": "/blog/sukienki-maxi-na-lato/"
+},
+{
+"cz": "/blog/r---6-modnich-trendu-pro-jaro-leto-2022/",
+"pl": "/blog/trendy-moda-wiosna-lato/"
+},
+{
+"cz": "/blog/manikura-roku-2022--11-trendy-barev/",
+"pl": "/blog/modne-kolory-paznokci/"
+},
+{
+"cz": "/blog/5-veci-na-ktere-nezapomenout-na-valentyna/",
+"pl": "/blog/jak-spedzic-walentynki/"
+},
+{
+"cz": "/blog/7-tipu-na-vanocni-darky-pro-zeny--ktere-miluji-modu-a-styl/",
+"pl": "/blog/prezent-swiateczny-dla-kobiety/"
+},
+{
+"cz": "/blog/pletenina-vladne-podzimu/",
+"pl": "/blog/dzianina-na-jesien/"
+},
+{
+"cz": "/blog/zima-ma-sve-favority--budte-pripravena/",
+"pl": "/blog/modne-ubrania-na-zime/"
+},
+{
+"cz": "/blog/cruelty-free-kuze-ekologicka-alernativa-budoucnosti/",
+"pl": "/blog/skora-z-grzybow/"
+},
+{
+"cz": "/blog/jakou-obuv-vybrat-na-letosni-jaro-a-leto/",
+"pl": "/blog/buty-na-wiosne-i-lato/"
+},
+{
+"cz": "/blog/povlec--eni--ktere-me--ni-spa--nek--proc-za--lez--i-na-materia--lu-i-vu--ni-loz--ni--ho-pra--dla/",
+"sk": "/blog/ako-vybrat-obliecky-pre-kvalitny-spanok/"
+},
+{
+"cz": "/blog/jak-vybrat-vuni-do-bytu-podle-mistnosti/",
+"sk": "/blog/ako-vybrat-vonu-do-bytu/"
+},
+{
+"cz": "/blog/jak-nejlepe-vycistit-pracku-a-proc-to-delat/",
+"sk": "/blog/ako-vycistit-pracku/"
+},
+{
+"cz": "/blog/loznice-jako-z-pinterestu/",
+"sk": "/blog/lanove-obliecky-do-spalne/"
 }
 ]
