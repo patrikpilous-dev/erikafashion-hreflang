@@ -25,18 +25,31 @@
     return s.length < 2 ? "0" + s : s;
   }
 
+  /* Mapa je z verejneho repozitare: pustit jen znamy web a cestu na nem, nic jineho. */
+  function clean(raw) {
+    var out = {};
+    ORDER.forEach(function (o) {
+      var p = raw && Object.prototype.hasOwnProperty.call(raw, o) ? raw[o] : null;
+      if (typeof p === "string" && p.length < 500 && /^\/(?!\/)[^\s"'<>\\]*$/.test(p)) out[o] = p;
+    });
+    return out;
+  }
+
   function render(alts) {
     var box = document.querySelector(".footer-language");
     if (!box) return;
-    var html = "";
+    box.textContent = "";
     ORDER.forEach(function (o) {
       if (o === cur) return;
-      var s = SITES[o];
-      var href = "https://" + s.host + (alts[o] || "/");
-      html += '<a href="' + href + '" class="footer-language__item" hreflang="' + s.lang + '">' +
-        '<img loading="lazy" src="' + s.flag + '" alt="' + s.alt + '" /> ' + s.label + "</a>";
+      var s = SITES[o], a = document.createElement("a"), i = document.createElement("img");
+      a.href = "https://" + s.host + (alts[o] || "/");
+      a.className = "footer-language__item";
+      a.hreflang = s.lang;
+      i.loading = "lazy"; i.src = s.flag; i.alt = s.alt;
+      a.appendChild(i);
+      a.appendChild(document.createTextNode(" " + s.label));
+      box.appendChild(a);
     });
-    box.innerHTML = html;
   }
 
   function head(alts) {
@@ -55,7 +68,7 @@
     fetch(BASE + "m/" + cur + "/" + shard(path) + ".json")
       .then(function (r) { return r.ok ? r.json() : {}; })
       .catch(function () { return {}; })
-      .then(function (m) { var a = m[path] || {}; render(a); head(a); });
+      .then(function (m) { var a = clean(m && m[path]); render(a); head(a); });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();
