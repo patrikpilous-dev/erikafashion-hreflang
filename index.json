@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T12:22:51Z",
- "groups": 15510,
+ "generated": "2026-12-25T12:08:07Z",
+ "groups": 15501,
  "by_domain": {
-  "cz": 15509,
-  "sk": 5945,
-  "pl": 15501
+  "cz": 15500,
+  "sk": 5936,
+  "pl": 15492
  },
  "param_cache": 10085,
  "param_pending": 0,
- "seconds": 20
+ "seconds": 18
 }
